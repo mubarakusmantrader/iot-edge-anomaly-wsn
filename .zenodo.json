@@ -1,0 +1,9 @@
+{
+  "title": "Energy-aware edge anomaly detection for LoRa wireless sensor networks (simulation)",
+  "upload_type": "software",
+  "description": "<p>A Python simulation that compares three reporting strategies for a battery-powered LoRa sensor node: sending every reading, sending window averages, and detecting anomalies on the node and sending only alerts and changes. In the default experiment the on-node approach cut uplinks by about 97% and estimated energy by about 91% versus sending everything, while keeping event recall at 0.98. The energy model uses assumed datasheet-style values and the data are synthetic; this is not a hardware measurement.</p>",
+  "creators": [{"name": "Usman Trader, Mubarak"}],
+  "license": "MIT",
+  "keywords": ["IoT", "wireless sensor networks", "edge computing", "LoRa", "anomaly detection", "energy efficiency"],
+  "access_right": "open"
+}
