@@ -1,0 +1,4 @@
+strategy,uplinks_per_node_day_mean,uplinks_per_node_day_std,energy_j_per_node_day_mean,energy_j_per_node_day_std,battery_life_days_mean,battery_life_days_std,recall_mean,recall_std,precision_mean,precision_std,f1_mean,f1_std,false_alarms_per_node_day_mean,false_alarms_per_node_day_std,median_delay_s_mean,median_delay_s_std,rmse_c_mean,rmse_c_std
+baseline,8640.0,0.0,108.3269,0.0,219.3361,0.0,0.979,0.0133,1.0,0.0,0.9893,0.0068,0.0,0.0,0.0,0.0,0.0372,0.0047
+aggregate,1440.0,0.0,23.0441,0.0,1031.0673,0.0,0.4194,0.0301,0.8092,0.0316,0.552,0.0298,0.66,0.1393,175.0,6.3246,0.252,0.0026
+edge,291.08,4.4084,9.6634,0.0522,2458.8308,13.248,0.9833,0.0076,1.0,0.0,0.9916,0.0038,0.0,0.0,0.0,0.0,0.2574,0.0132
