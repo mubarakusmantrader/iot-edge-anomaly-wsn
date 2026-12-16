@@ -25,7 +25,7 @@ The on-node detector is small: an exponentially weighted moving average (EWMA) z
 | aggregate | 1440 | 23.0 | 1031 | 0.42 | 0.81 | 175 s | 0.25 |
 | **edge** | **291** | **9.7** | **2459** | **0.98** | **1.00** | **0 s** | 0.26 |
 
-![summary](results/summary.png)
+The experiment script generates `results/summary.png` alongside the machine-readable result files.
 
 What this shows:
 
