@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Energy-aware edge anomaly detection for LoRa wireless sensor networks (simulation)"
+version: 1.0.0
+date-released: 2026-12-16
+license: MIT
+type: software
+authors:
+  - given-names: "Mubarak"
+    family-names: "Usman Trader"
+    # Add your ORCID and affiliation here if you have them:
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+    # affiliation: "..."
+keywords:
+  - IoT
+  - wireless sensor networks
+  - edge computing
+  - LoRa
+  - anomaly detection
+  - energy efficiency
+repository-code: "https://github.com/mubarakusmantrader/iot-edge-anomaly-wsn"
