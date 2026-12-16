@@ -13,7 +13,7 @@ I compare three ways a node can report temperature-like data over a LoRa link:
 | `edge` | Only alerts, changes of 0.5 °C or more, and an hourly heartbeat | On the node |
 
 The on-node detector is small: an exponentially weighted moving average (EWMA) z-score plus a
-"stuck sensor" rule. It keeps four numbers of state, so it fits on a small microcontroller.
+"stuck sensor" rule. It keeps only a small set of scalar state, so it is suitable for a small microcontroller.
 
 ## Results
 
